@@ -57,4 +57,8 @@ To correctly import the images into **3D Slicer**, follow these steps:
 
 ---
 
-🔙 [**Home**](https://github.com/rubpergar/3D-Slicer-guide/wiki) | ➡️ [**Next: Visualization**](https://github.com/rubpergar/3D-Slicer-guide/wiki/Visualization)
+⏮️ [**🏠 Home**](https://github.com/rubpergar/3D-Slicer-guide/wiki)
+
+⬅️ [**Anterior: 🛠️ Preparación del Entorno**](https://github.com/rubpergar/3D-Slicer-guide/wiki/Preparaci%C3%B3n-entorno)
+
+➡️ [**Siguiente: 👀 Visualización**](https://github.com/rubpergar/3D-Slicer-guide/wiki/Visualizaci%C3%B3n)
