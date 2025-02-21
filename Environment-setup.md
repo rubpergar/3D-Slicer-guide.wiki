@@ -43,3 +43,7 @@ To extract radiomic features and work with segmented structures, you need to ins
 Once all extensions are installed, it is **mandatory** to restart **3D Slicer** for the changes to take effect.  
 
 ✅ Your environment is now ready to start working with medical images and extracting radiomic features! 🚀  
+
+---
+
+🔙 [**Home**](https://github.com/rubpergar/3D-Slicer-guide/wiki) | ➡️ [**Next: Importing images**](https://github.com/rubpergar/3D-Slicer-guide/wiki/Importing-images)
