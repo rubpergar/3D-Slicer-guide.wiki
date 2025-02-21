@@ -45,5 +45,8 @@ Once all extensions are installed, it is **mandatory** to restart **3D Slicer** 
 ✅ Your environment is now ready to start working with medical images and extracting radiomic features! 🚀  
 
 ---
+---
 
-🔙 [**Home**](https://github.com/rubpergar/3D-Slicer-guide/wiki) | ➡️ [**Next: Importing images**](https://github.com/rubpergar/3D-Slicer-guide/wiki/Importing-images)
+⏮️ [**🏠 Home**](https://github.com/rubpergar/3D-Slicer-guide/wiki)
+
+➡️ [**Siguiente: 📥 Importing images**](https://github.com/rubpergar/3D-Slicer-guide/wiki/Importing-images)
