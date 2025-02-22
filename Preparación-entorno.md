@@ -46,6 +46,6 @@ Una vez instaladas todas las extensiones, es **obligatorio** reiniciar **3D Slic
 
 ---
 
-⏮️ [**🏠 Inicio**](https://github.com/rubpergar/3D-Slicer-guide/wiki)
+⏮️ [**🚀 Inicio**](https://github.com/rubpergar/3D-Slicer-guide/wiki/Inicio)
 
 ➡️ [**Siguiente: 📥 Importación de Imágenes**](https://github.com/rubpergar/3D-Slicer-guide/wiki/Importaci%C3%B3n-de-im%C3%A1genes)
