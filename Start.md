@@ -41,6 +41,6 @@ In this guide, we will focus on obtaining **radiomics** features from **CT scans
 ## 🚀 **Get Started Now!**  
 
 📌 To start setting up 3D Slicer, go to the first section of the guide:  
-🔗 **➡️ [Environment Setup](https://github.com/rubpergar/3D-Slicer-guide/wiki/Environment-Setup)**  
+➡️ **[Environment Setup](https://github.com/rubpergar/3D-Slicer-guide/wiki/Environment-Setup)**  
 
 📚 **We hope this guide helps you with your medical imaging and radiomics analysis!**  
