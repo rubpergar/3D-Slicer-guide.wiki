@@ -1,4 +1,4 @@
-# 📥 Importing Medical Images  
+# 📥 Importing Images  
 
 In this section, you will learn how to import medical images into **3D Slicer**, using DICOM images from patients with **non-small cell lung cancer (NSCLC)**.  
 
