@@ -47,6 +47,6 @@ Once all extensions are installed, it is **mandatory** to restart **3D Slicer** 
 ---
 ---
 
-⏮️ [**🏠 Home**](https://github.com/rubpergar/3D-Slicer-guide/wiki)
+⏮️ [**🚀 Start**](https://github.com/rubpergar/3D-Slicer-guide/wiki/Start)  
 
 ➡️ [**Siguiente: 📥 Importing images**](https://github.com/rubpergar/3D-Slicer-guide/wiki/Importing-images)
