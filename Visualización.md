@@ -18,9 +18,13 @@ Una vez cargados los datos, aparecerán **cuatro ventanas de visualización** en
 - 🟨 **Ventana amarilla**: Vista sagital.  
 - 🔵 **Ventana azul**: Representación de la segmentación basada en **RTSTRUCT**.  
 
-    <img src="https://github.com/user-attachments/assets/177a13e5-afe1-41dd-84cc-2edaaed2698f" width="700"> &#8195; <img src="https://github.com/user-attachments/assets/876b0c9e-74d5-437d-8f93-433a1ddc2a5e" width="350">
+  <div style="display: flex; align-items: center; gap: 20px;">
+      <img src="https://github.com/user-attachments/assets/177a13e5-afe1-41dd-84cc-2edaaed2698f" width="700"> &#8195;
+      <img src="https://github.com/user-attachments/assets/876b0c9e-74d5-437d-8f93-433a1ddc2a5e" width="350">
+  </div>
 
-> **Nota:** En algunos casos, la segmentación **RTSTRUCT** aparecerá centrada en la ventana azul. Sin embargo, en otros casos, como en el paciente **LUNG1-001**, la segmentación puede aparecer desplazada hacia abajo. Si esto ocurre, **haz zoom hacia atrás** hasta que la región segmentada sea visible. 
+> **Nota:** En algunos casos, la segmentación **RTSTRUCT** aparecerá centrada en la ventana azul. Sin embargo, en otros casos, como en el paciente **LUNG1-001**, la segmentación puede aparecer desplazada hacia abajo. Si esto ocurre, **haz zoom hacia atrás** hasta que la región segmentada sea visible.  
+>  
 > <img src="https://github.com/user-attachments/assets/78f01b48-659a-4834-b6de-fc533d6f0d96" width="350">
   
 
