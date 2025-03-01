@@ -2,14 +2,28 @@
 
 En esta sección aprenderás a importar imágenes médicas en **3D Slicer**, utilizando imágenes DICOM de pacientes con **cáncer de pulmón de célula no pequeña (NSCLC)**.
 
-## 🔍 Datos de los Pacientes
-En la carpeta [`images`](https://github.com/rubpergar/3D-Slicer-guide/tree/main/images) de este repositorio, encontrarás imágenes correspondientes a **dos pacientes** de la base de datos pública **NSCLC-Radiomics**, disponible en [The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/nsclc-radiomics/).
+## 🔍 Datos de los Pacientes  
 
-Estas imágenes han sido extraídas del siguiente estudio:
+En la carpeta [`images`](https://github.com/rubpergar/3D-Slicer-guide/tree/main/images) de este repositorio, encontrarás imágenes correspondientes a **dos pacientes** de la base de datos pública **NSCLC-Radiomics**, disponible en [The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/nsclc-radiomics/).  
 
-> Aerts, H. J. W. L., Wee, L., Rios Velazquez, E., Leijenaar, R. T. H., Parmar, C., Grossmann, P., Carvalho, S., Bussink, J., Monshouwer, R., Haibe-Kains, B., Rietveld, D., Hoebers, F., Rietbergen, M. M., Leemans, C. R., Dekker, A., Quackenbush, J., Gillies, R. J., Lambin, P. (2014). *Data From NSCLC-Radiomics (version 4) [Data set]. The Cancer Imaging Archive.* [https://doi.org/10.7937/K9/TCIA.2015.PF0M9REI](https://doi.org/10.7937/K9/TCIA.2015.PF0M9REI)
+Estas imágenes han sido extraídas del siguiente estudio:  
 
-Esta base de datos contiene imágenes de **422 pacientes** con **NSCLC**, donde se incluyen **escaneos CT (tomografía computarizada) previos al tratamiento**, junto con **segmentaciones manuales realizadas por un oncólogo radioterapeuta** del volumen tumoral.
+> Aerts, H. J. W. L., Wee, L., Rios Velazquez, E., Leijenaar, R. T. H., Parmar, C., Grossmann, P., Carvalho, S., Bussink, J., Monshouwer, R., Haibe-Kains, B., Rietveld, D., Hoebers, F., Rietbergen, M. M., Leemans, C. R., Dekker, A., Quackenbush, J., Gillies, R. J., Lambin, P. (2014). *Data From NSCLC-Radiomics (version 4) [Data set]. The Cancer Imaging Archive.*  
+> 📎 [https://doi.org/10.7937/K9/TCIA.2015.PF0M9REI](https://doi.org/10.7937/K9/TCIA.2015.PF0M9REI)  
+
+Esta base de datos contiene imágenes de **422 pacientes** con **NSCLC**, donde se incluyen **escaneos CT (tomografía computarizada) previos al tratamiento**, junto con **segmentaciones manuales realizadas por un oncólogo radioterapeuta** del volumen tumoral.  
+
+### ⚠️ Uso de los Datos  
+
+El conjunto de datos **NSCLC-Radiomics** se encuentra bajo la licencia **Creative Commons Attribution-NonCommercial 3.0 (CC BY-NC 3.0)**. Esto significa que:  
+
+✔️ **Se permite el uso, distribución y modificación** del contenido, siempre que se otorgue el crédito adecuado a los autores originales.  
+❌ **No se permite el uso comercial** del contenido sin permiso explícito de los propietarios de los datos.  
+
+Este material se ha utilizado **exclusivamente con fines educativos y de investigación** en el contexto de esta guía.  
+
+📜 Más información sobre la licencia:  
+🔗 [Creative Commons BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/)  
 
 ## 📂 Contenido de las Carpetas
 Dentro de la carpeta `images`, encontrarás dos subcarpetas, **LUNG1-001** y **LUNG1-006**, cada una correspondiente a un paciente. En cada una de estas carpetas hay tres directorios:
