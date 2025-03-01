@@ -23,14 +23,15 @@ Inside the **Radiomics** module, you will find several customization options for
 
 ### 2️⃣ Customizing Feature Extraction  
 - Click **Extraction customization** to manually select the feature classes to extract:  
-  - `firstorder`  
-  - `glcm`  
-  - `gldm`  
-  - `glrlm`  
-  - `glszm`  
-  - `ngtdm`  
-  - `shape`  
-  - `shape 2D`  
+  - `firstorder` : Calculates basic statistical properties of the image, such as mean, standard deviation, skewness, and kurtosis, reflecting the intensity distribution.  
+  - `glcm` (Gray Level Co-occurrence Matrix): Evaluates the spatial relationship between pixels to describe image texture, measuring contrast, homogeneity, and correlation.  
+  - `gldm` (Gray Level Dependence Matrix): Captures the dependency of intensity values within the image, useful for characterizing fine and homogeneous textures.  
+  - `glrlm` (Gray Level Run Length Matrix): Analyzes repeating intensity patterns, useful for evaluating granularity and uniformity in textures.  
+  - `glszm` (Gray Level Size Zone Matrix): Measures the distribution of zones with the same gray level, providing insights into the structural heterogeneity of the image.  
+  - `ngtdm` (Neighboring Gray Tone Difference Matrix): Assesses intensity variations in relation to neighboring pixels, useful for detecting coarse textures.  
+  - `shape` : Extracts geometric characteristics of the segmented volume, such as size, compactness, and sphericity of the region of interest.  
+  - `shape 2D` : Similar to `shape`, but applied to two-dimensional image slices, useful when analyzing sections instead of full volumes.  
+
 - For more details on each feature type, refer to the official documentation:  
   👉 [PyRadiomics Features](https://pyradiomics.readthedocs.io/en/latest/features.html)  
 
