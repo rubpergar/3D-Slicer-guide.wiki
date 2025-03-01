@@ -4,11 +4,26 @@ In this section, you will learn how to import medical images into **3D Slicer**,
 
 ## 🔍 Patient Data  
 
-In the **[`images`](https://github.com/rubpergar/3D-Slicer-guide/tree/main/images)** folder of this repository, you will find **two patient datasets** from the public **NSCLC-Radiomics** database, available at **[The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/nsclc-radiomics/)**. These images were extracted from the following study:  
+In the [`images`](https://github.com/rubpergar/3D-Slicer-guide/tree/main/images) folder of this repository, you will find images corresponding to **two patients** from the public **NSCLC-Radiomics** dataset, available on [The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/nsclc-radiomics/).  
 
-> **Aerts, H. J. W. L., Wee, L., Rios Velazquez, E., Leijenaar, R. T. H., Parmar, C., Grossmann, P., Carvalho, S., Bussink, J., Monshouwer, R., Haibe-Kains, B., Rietveld, D., Hoebers, F., Rietbergen, M. M., Leemans, C. R., Dekker, A., Quackenbush, J., Gillies, R. J., Lambin, P. (2014).** *Data From NSCLC-Radiomics (version 4) [Data set]. The Cancer Imaging Archive.* [https://doi.org/10.7937/K9/TCIA.2015.PF0M9REI](https://doi.org/10.7937/K9/TCIA.2015.PF0M9REI)  
+These images were extracted from the following study:  
 
-This dataset contains images from **422 patients** diagnosed with **NSCLC**, including **pre-treatment CT scans** along with **manual segmentations performed by a radiation oncologist** to define tumor volumes.  
+> Aerts, H. J. W. L., Wee, L., Rios Velazquez, E., Leijenaar, R. T. H., Parmar, C., Grossmann, P., Carvalho, S., Bussink, J., Monshouwer, R., Haibe-Kains, B., Rietveld, D., Hoebers, F., Rietbergen, M. M., Leemans, C. R., Dekker, A., Quackenbush, J., Gillies, R. J., Lambin, P. (2014). *Data From NSCLC-Radiomics (version 4) [Data set]. The Cancer Imaging Archive.*  
+> 📎 [https://doi.org/10.7937/K9/TCIA.2015.PF0M9REI](https://doi.org/10.7937/K9/TCIA.2015.PF0M9REI)  
+
+This dataset contains images of **422 patients** with **NSCLC**, including **pre-treatment CT scans** along with **manually segmented tumor volumes by a radiation oncologist**.  
+
+### ⚠️ Data Usage  
+
+The **NSCLC-Radiomics** dataset is licensed under **Creative Commons Attribution-NonCommercial 3.0 (CC BY-NC 3.0)**. This means that:  
+
+✔️ **Use, distribution, and modification** of the content are allowed, as long as proper credit is given to the original authors.  
+❌ **Commercial use is not permitted** without explicit permission from the dataset owners.  
+
+This material has been used **exclusively for educational and research purposes** within the scope of this guide.  
+
+📜 More information about the license:  
+🔗 [Creative Commons BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/)  
 
 ## 📂 Folder Structure  
 
