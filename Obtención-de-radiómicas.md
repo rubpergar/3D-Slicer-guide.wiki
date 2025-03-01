@@ -23,14 +23,14 @@ Dentro del módulo **Radiomics**, encontrarás varias opciones de personalizaci�
 
 ### 2️⃣ Personalización de la extracción  
 - Haz clic en **Extraction customization** para seleccionar manualmente los tipos de características a extraer:  
-  - `firstorder`  
-  - `glcm`  
-  - `gldm`  
-  - `glrlm`  
-  - `glszm`  
-  - `ngtdm`  
-  - `shape`  
-  - `shape 2D`  
+  - `firstorder` : Calcula estadísticas básicas de la imagen, como media, desviación estándar, asimetría y curtosis, reflejando la distribución de intensidades.  
+  - `glcm` (Matriz de Co-ocurrencia de Niveles de Gris): Evalúa la relación espacial entre los píxeles para describir la textura de la imagen, midiendo contrastes, homogeneidad y correlación.  
+  - `gldm` (Matriz de Dependencia de Nivel de Gris): Captura la dependencia de los valores de intensidad dentro de la imagen, útil para caracterizar texturas finas y homogéneas.  
+  - `glrlm` (Matriz de Longitud de Carrera de Nivel de Gris): Analiza patrones de repetición de intensidades, útil para evaluar la granularidad y uniformidad de las texturas.  
+  - `glszm` (Matriz de Tamaño de Zona de Nivel de Gris): Mide la distribución de zonas con el mismo nivel de gris, proporcionando información sobre la heterogeneidad estructural de la imagen.  
+  - `ngtdm` (Matriz de Dependencia de Tonalidad de Nivel de Gris): Evalúa variaciones de intensidad en relación con los píxeles vecinos, útil para detectar texturas gruesas.  
+  - `shape` (Forma 3D): Extrae características geométricas del volumen segmentado, como el tamaño, la compactación y la esfericidad de la región de interés.  
+  - `shape 2D` (Forma 2D): Similar a `shape`, pero aplicado a cortes bidimensionales de la imagen, útil cuando se analizan secciones en lugar de volúmenes completos.  
 - Para más detalles sobre cada tipo de característica, consulta la documentación oficial:  
   👉 [PyRadiomics Features](https://pyradiomics.readthedocs.io/en/latest/features.html)  
 
