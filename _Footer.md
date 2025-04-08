@@ -9,7 +9,7 @@
 - [PyRadiomics Docs](https://pyradiomics.readthedocs.io/en/latest/)  
 
 📬 **Contact:**  
-For suggestions or bug reports, open an [issue](https://github.com/rubpergar/3D-Slicer-guide/issues) or contact me at **rupg29@gmail.com**.  
+For suggestions or bug reports, open an [issue](https://github.com/rubpergar/3D-Slicer-guide/issues) or contact me at **rubpergar@alum.us.es**.  
 
 
 ---
