@@ -1,4 +1,4 @@
-# ✨ Guía de 3D Slicer para la Obtención de Radiómicas ✨ 
+# Guía de 3D Slicer para la Obtención de Radiómicas
 <img src="https://github.com/user-attachments/assets/ddc88315-371e-4d98-afa4-c499f3de2987" width="300"> 
 &#8195; &#8195; &#8195;
 <img src="https://github.com/user-attachments/assets/c0dd6a28-43bb-428f-8e00-f11f24a82d03" width="500">   
